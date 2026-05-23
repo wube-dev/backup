@@ -1,0 +1,101 @@
+==============================
+JAVASCRIPT COMMON METHODS CHEAT SHEET
+==============================
+
+------------------------------
+1. STRING METHODS
+------------------------------
+.length           → Returns length of string
+.trim()           → Removes whitespace from start & end
+.toUpperCase()    → Converts string to uppercase
+.toLowerCase()    → Converts string to lowercase
+.includes()       → Checks if substring exists
+.indexOf()        → Returns first index of substring
+.slice()          → Extracts part of string
+.replace()        → Replaces part of string
+.split()          → Converts string to array by separator
+
+Example:
+let str = "  Hello World  ";
+console.log(str.trim()); // "Hello World"
+
+------------------------------
+2. ARRAY METHODS
+------------------------------
+.length           → Number of elements
+.push()           → Add element at end
+.pop()            → Remove last element
+.shift()          → Remove first element
+.unshift()        → Add element at start
+.indexOf()        → Find index of element
+.includes()       → Check if element exists
+.forEach()        → Loop through array
+.map()            → Returns new array after transform
+.filter()         → Returns new array with filtered elements
+.reduce()         → Reduce array to single value
+.sort()           → Sort array elements
+.splice()         → Add/remove elements at specific index
+
+Example:
+let arr = [1,2,3];
+arr.push(4);      // [1,2,3,4]
+
+------------------------------
+3. NUMBER METHODS
+------------------------------
+Number()          → Convert string to number
+parseInt()        → Convert string to integer
+parseFloat()      → Convert string to float
+.toFixed(n)       → Format number to n decimals
+Math.round()      → Round nearest integer
+Math.floor()      → Round down
+Math.ceil()       → Round up
+Math.random()     → Random number 0-1
+
+Example:
+console.log((3.1415).toFixed(2)); // "3.14"
+
+------------------------------
+4. DOM METHODS
+------------------------------
+getElementById()          → Select element by ID
+getElementsByClassName()  → Select elements by class
+querySelector()           → Select first element by CSS selector
+querySelectorAll()        → Select all elements by CSS selector
+.innerHTML                → Get/set HTML content
+.innerText                → Get/set text content
+.style                    → Change element styles
+.classList.add()          → Add class
+.classList.remove()       → Remove class
+.classList.toggle()       → Toggle class
+
+Example:
+let div = document.getElementById("myDiv");
+div.style.color = "red";
+
+------------------------------
+5. EVENT METHODS
+------------------------------
+addEventListener()        → Attach an event
+removeEventListener()     → Remove event
+event.preventDefault()    → Stop default behavior
+event.stopPropagation()   → Stop event bubbling
+
+Example:
+btn.addEventListener("click", () => alert("Clicked!"));
+
+------------------------------
+6. OTHER COMMON JS FUNCTIONS
+------------------------------
+alert()          → Show alert box
+prompt()         → Take user input
+confirm()        → Ask yes/no question
+console.log()    → Debugging output
+setTimeout()     → Run code after delay
+setInterval()    → Run code repeatedly
+clearInterval()  → Stop interval
+
+Example:
+setTimeout(()=>console.log("Hello"), 1000);
+
+==============================

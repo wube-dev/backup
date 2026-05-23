@@ -1,0 +1,28 @@
+
+ trick for dev
+ ................................
+<div id="myd"></div>
+sec*3>div>ui>li*4{list of my}>
+
+title{google of}>
+
+sec+div+ul+li>
+h>p{wube}>hr>h1{go}>srong>
+div>h.hgc>div+p.pgc>
+....................
+..................
+my note
+after "." is class name
+after "#" is id name
+> this indicates child or nested ቀጥለክ ግባ ማለት ነው
++ this indicates sibling or on same level/tag
+* this indicates how many times to repeat
+{} this indicates text to be written
+ example li*4{list of my}
+[] this indicates attributes like src,href,alt etc
+example img[src="image.jpg" alt="my image"]
+() this indicates grouping 
+example (header>nav>ul>li*3>a)+section>article>h1+p+img[src="image.jpg" alt="my image"]+footer>p{copyright 2024 by me}
+.................................-->
+form:get
+form:

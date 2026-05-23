@@ -1,0 +1,301 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+
+body {
+  font-size: 20px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin top: 0;
+}
+
+.headerdata ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 12px 20px;
+  gap: 25px;
+}
+
+.headerdata ul li a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  color: #f5f5f7;
+  transition: color 0.3s ease;
+}
+
+.headerdata ul li a:hover {
+  color: #2997ff;
+}
+
+
+.headerdata ul li img {
+  width: 18px;
+  height: auto;
+  vertical-align: middle;
+  transition: opacity 0.3s ease;
+}
+
+.headerdata ul li img:hover {
+  opacity: 0.7;
+}
+
+.section1 {
+  background: #fafafa;
+  text-align: center;
+  padding: 25px 0;
+}
+
+
+.product-title {
+  font-weight: 700;
+  font-size: 45px;
+  text-align: center;
+}
+
+.description {
+  font-size: 2em;
+  font-weight: 10px;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.price-wrapper {
+  color: #86868b;
+  font-size: 0.85em;
+  text-align: center;
+}
+
+.links-wrapper {
+  padding: 15px 0;
+  text-align: center;
+}
+
+.links-wrapper ul li {
+  display: inline-block;
+  padding-right: 20px;
+}
+
+.links-wrapper ul li a {
+  text-decoration: none;
+  color: #06c;
+}
+
+.links-wrapper ul li a:hover {
+  color: black;
+}
+
+.links-wrapper ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+
+
+.section2 {
+  height: 580px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding: 65px 20px;
+  color: #fff;
+  background-image: url(../images/home/iphone11-pro-bg.jpg);
+
+}
+
+.section2 ul li {
+  list-style: none;
+  display: inline;
+  color: #f5f5f7;
+}
+
+
+
+.section3 {
+  background-image: url(../images/home/iphone11-bg.jpg);
+  height: 580px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.sectionA {
+  height: 580px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  width: 50%;
+  margin: 1% 0.5% 0% 1%;
+  padding-top: 54px;
+  background-image: url(../images/home/watch-series-5.jpg);
+}
+
+.sectionB {
+  height: 580px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  width: 50%;
+  margin: 1% 1% 0% 0.5%;
+  padding-top: 54px;
+  background-image: url(../images/home/apple-card.jpg);
+}
+
+.sectionC {
+  background-image: url(../images/home/apple-tv-background.jpg);
+  height: 580px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  width: 50%;
+
+}
+
+
+.ser {
+  padding: 180px 0 200px;
+}
+
+
+.war a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f144";
+  padding-left: 15px;
+}
+
+.war a {
+  text-decoration: none;
+
+}
+
+.sectionD {
+  height: 500px;
+  width: 50%;
+  padding-top: 40px;
+  background-color: black;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  background-image: url(../images/home/air-pods.jpg);
+}
+
+
+.sectionD,
+.links-wrapper a {
+  padding-bottom: 300px;
+}
+
+.sectionE {
+  background: #fafafa;
+  text-align: center;
+  height: 580px;
+  width: 50%;
+  margin: 6px;
+  padding-top: 30px;
+  padding: 25px 0;
+}
+
+
+
+.sectionF {
+  background: #fafafa;
+  text-align: center;
+  height: 580px;
+  width: 50%;
+  margin: 6px;
+  padding-top: 30px;
+  padding: 25px 0;
+}
+
+.AB {
+  display: flex;
+  margin: 30px 30px 30px 30px ;
+}
+
+.CD {
+  display: flex;
+  margin: 30px 30px 30px 30px;
+}
+
+.EF {
+  display: flex;
+  margin: 30px 30px 30px 30px;
+}
+
+.footer-describtion {
+  background-color: white;
+  color: #1d1d1f;
+  font-size: .65em;
+  padding-top: 22px;
+  border-bottom: 1px solid #d2d2d7;
+  color: #86868b;
+  padding: 17px 0 20px;
+
+  width: 1000px;
+  height: auto;
+}
+
+h3 {
+  padding: 22px 50px 22px 0px;
+  text-align: initial;
+}
+
+.footer-list {
+  display: flex;
+  padding: 22px 33px 22px 33px;
+  text-align: initial;
+}
+
+footer ul li {
+  list-style: none;
+  PR: 66px;
+
+}
+
+footer ul li a {
+  text-decoration: none;
+}
+
+footer ul li a:hover {
+  text-decoration: underline;
+}
+
+.date {
+  border-bottom: 1px solid #d2d2d7;
+  padding: 17px 0 20px;
+  margin: 22px 0px;
+}
+.w ul li{
+  display:inline;
+ color: #2997ff;
+ padding-right: 52px;
+}
+.foter-wrapper{
+  mask-type: 22PX;
+  justify-items: center;
+}

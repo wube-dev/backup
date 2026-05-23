@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+img {
+  width: 100%;
+}
+body{
+  background-color:black;
+  color: rgb(231, 109, 10);
+  font-size: 44px;
+  
+}
+.logobg{
+  background-image: url(../image/BGlogo.jpg);
+  background-position: center;
+  background-size:cover;
+  height: 100vh;
+background-repeat:no-repeat ;
+background-size: cover;
+  /* Make it cover entire div */
+  background-position: center;
+  /* Center the image */
+  background-repeat: no-repeat;
+  /* No repeating */
+  position: relative;
+  /* Ensure layering works if needed */
+}
+.hero-section {
+  
+  /* Full viewport height */
+  background-image: url('background.jpg');
+  /* Your background image */
+ 
+}
+
+.logo {
+  width: 150px;
+  /* Adjust logo size */
+  z-index: 2;
+  /* Make sure it appears above background */
+}

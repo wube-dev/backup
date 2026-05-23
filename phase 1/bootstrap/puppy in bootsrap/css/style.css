@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+img {
+  width: 100%;
+}
+.bluBG{
+  background-color: #180f78;
+  color: white;
+  
+}
+.mis{
+  background-color: #9e1111;
+  color: white;
+  font-size: 34px;
+}
+h2{
+  font-size: 44px;
+  font-weight: 300;
+}
+h{
+ font-size: 344px; 
+ background-color: #54c52b;
+}

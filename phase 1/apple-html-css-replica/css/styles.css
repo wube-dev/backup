@@ -1,0 +1,614 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+img {
+	max-width: 100%;
+}
+body {
+	font-size: 20px; 
+	font-family: 'Montserrat', sans-serif;
+}
+
+/* Header Style */
+.header-wrapper {
+	background: black; 
+	color: #fff;
+	font-weight: 200;
+	font-size: 0.75em;	
+}
+.header-wrapper ul {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+.internal-wrapper {
+	width: 980px;
+	padding: 0 10px;
+	margin: 0 auto;
+}
+.header-wrapper .header-links-wrapper ul  li a {
+	text-decoration: none;
+	color: #fff;
+}
+.header-wrapper ul {
+	list-style: none;
+}
+.header-wrapper .header-links-wrapper ul  li {
+	display: inline-block;
+  padding: 14px 0 8px;
+  height: 25px;
+  opacity: 0.8;
+}
+.header-wrapper .header-links-wrapper ul  li:hover {
+	opacity: 1;
+}	
+.logo-link, .search-link, .cart-link {
+	width: 18px;	
+	display: block;
+}
+.header-wrapper .header-links-wrapper ul  li.logo-link {
+	padding: 12px 0 10px;
+}
+.header-wrapper .header-links-wrapper ul  li.search-link {
+	padding: 14px 0 8px;
+}
+.header-wrapper .header-links-wrapper ul  li.cart-link {
+	padding: 12px 0 10px;
+}
+
+/* Footer Styling */
+.footer-wrapper {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  font-size: .65em;
+}
+.upper-text-container {
+  border-bottom: 1px solid #d2d2d7;
+  color: #86868b;
+  padding: 17px 0 20px;
+}
+.upper-text-container a {
+	text-decoration: none;
+	color: #515154; 
+}
+.upper-text-container a:hover {
+	text-decoration: underline;
+}
+.footer-links-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.footer-wrapper ul {
+	list-style: none;
+	padding-bottom: 20px;
+}
+.footer-wrapper ul li{
+	padding: 5px 0;
+	font-size: 0.9em;
+}
+.footer-links-wrapper a {
+	color: #515154;
+	text-decoration: none;
+}
+.footer-links-wrapper a:hover {
+	text-decoration: underline;
+}
+.footer-links-wrapper h3 {
+	font-size: 12px;
+	font-weight: 600;
+}
+.my-apple-wrapper {
+	border-bottom: 1px solid #d2d2d7;
+	padding-bottom: 10px;
+	margin-bottom: 10px; 
+}
+.copyright-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  padding: 10px 0 20px;
+}
+.footer-links-terms ul li {
+  display: inline-block;
+  padding: 0 5px;
+  border-right: 1px solid #ccc;
+}
+.footer-links-terms ul li:last-child {
+	border-right: 0px;
+}
+.footer-links-terms ul li a {
+	text-decoration: none;
+	color: #515154;
+}
+.footer-links-terms ul li a:hover {
+	text-decoration: underline;
+}
+.footer-country {
+	display: inline-block;
+}
+.flag-wrapper {
+	display: inline-block;
+	vertical-align: middle;
+}
+.footer-country-name{
+	display: inline-block;
+	vertical-align: top;
+}
+
+/* Main Highlight */
+.main-highlight-wrapper {
+	background: #fafafa;
+	text-align: center;
+	padding: 25px 0;
+}
+.links-wrapper ul {
+	list-style: none;
+}
+.model {
+	font-size: .85em;
+}
+.product-title {
+	font-weight: 700;
+	font-size: 56px;
+}
+.brief-description {
+	font-size: 2em;
+}
+.links-wrapper {
+	padding: 15px 0;
+}
+.links-wrapper ul li {
+	display: inline-block;
+	padding-right: 20px;
+}
+.links-wrapper ul li a {
+	color: #06c;
+	text-decoration: none;
+}
+.links-wrapper ul li a:hover {
+	color: #000;
+}
+.links-wrapper ul li a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f105";
+  padding-left: 10px;
+}
+
+/* Second Highlight Section */
+.second-hightlight-wrapper {
+	background-image: url("../images/home/iphone11-pro-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+  background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+	color: #fff;
+}
+.title-wraper {
+	font-weight: 600;
+	font-size: 56px;	
+}
+.description-wrapper {
+	font-size: 26px;
+	padding: 10px 0;
+}
+.price-wrapper {
+	color: #86868b; 
+	font-size: 0.85em;
+}
+
+/* Third Highlight Section */
+.third-highlight-wrapper {
+	background-image: url("../images/home/iphone11-bg.jpg");
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	padding: 65px 20px;
+}
+
+/*Fourth Highlight Section */
+.fourth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.left-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;
+	width: 48.5%;
+	margin: 1% 0.5% 0% 1%; 
+	padding-top: 54px;
+}
+.fourth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/watch-series-5.jpg"); 
+}
+.right-side-wrapper {
+	height: 580px;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	text-align: center;	
+	width: 48.5%;
+	margin: 1% 1% 0% 0.5%; 
+	padding-top: 54px;
+}
+.fourth-heghlight-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/apple-card.jpg"); 
+}
+.description-wraper {
+	max-width: 430px;
+	margin: 0 auto;
+	padding: 10px; 
+}
+
+/*Fivth Highlight Section */
+.fifth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.fifth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/apple-tv-background.jpg"); 
+}
+.fifth-heghlight-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/air-pods.jpg"); 
+	color: #fff; 
+	background-size: initial;
+	background-color: #000;
+	background-position: bottom;
+}
+.logo-wrapper {
+	font-size: 40px;
+	font-weight: bold;
+}
+.tvshow-logo-wraper {
+	padding: 180px 0 200px;
+}
+.watch-more-wrapper a {
+	text-decoration: none;
+	font-size: 0.85em;
+}
+.watch-more-wrapper a:after {
+  font-family: "FontAwesome";
+  font-weight: 900;
+  content: "\f144";
+  padding-left: 15px;
+}
+/*Sixth Highlight Section */
+.sixth-heghlight-wrapper {
+	display: flex;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+  background: #fff;
+}
+.sixth-heghlight-wrapper .left-side-wrapper {
+	background-image:  url("../images/home/macbook-pro.jpg"); 
+	background-size: initial;
+	background-color: #fafafa;
+	background-position: bottom;
+}
+.sixth-heghlight-wrapper .right-side-wrapper {
+	background-image:  url("../images/home/new-ipad.jpg"); 
+}
+.product-title-small {
+	font-weight: 700;
+	font-size: 45px;
+}
+
+
+/*         huuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuer */
+
+
+
+/* Apple Style Carousel */
+.carousel {
+	width: 100%;
+	overflow: hidden;
+	position: relative;
+	background: #f5f5f7;
+	padding: 60px 0;
+	margin: 40px 0;
+}
+
+.carousel::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 1px;
+	background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.1), transparent);
+}
+
+.slides {
+	display: flex;
+	animation: slide 30s linear infinite;
+	width: calc(100% + 300px);
+	margin-left: -150px;
+}
+
+#pause-toggle:checked~.slides {
+	animation-play-state: paused;
+}
+
+.slide {
+	flex: 0 0 auto;
+	width: 274px;
+	margin: 0 8px;
+	position: relative;
+	border-radius: 18px;
+	overflow: hidden;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	background: white;
+}
+
+.slide:hover {
+	transform: translateY(-10px) scale(1.02);
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.slide img {
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+	display: block;
+}
+
+.slide-info {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+	color: white;
+	padding: 20px;
+	opacity: 0;
+	transform: translateY(20px);
+	transition: all 0.3s ease;
+}
+
+.slide:hover .slide-info {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.slide-info h3 {
+	font-size: 18px;
+	font-weight: 600;
+	margin: 0 0 5px 0;
+}
+
+.slide-info p {
+	font-size: 14px;
+	opacity: 0.9;
+	margin: 0;
+}
+
+/* Circle Container with Pause/Play */
+.circle-container {
+	position: absolute;
+	top: 20px;
+	right: 20px;
+	z-index: 10;
+}
+
+.pause-play-btn {
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.9);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+	position: relative;
+}
+
+.pause-play-btn:hover {
+	background: white;
+	transform: scale(1.1);
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.pause-icon,
+.play-icon {
+	font-size: 16px;
+	color: #1d1d1f;
+	position: absolute;
+	transition: all 0.3s ease;
+}
+
+.play-icon {
+	opacity: 0;
+	transform: scale(0.5);
+}
+
+#pause-toggle:checked~.circle-container .pause-icon {
+	opacity: 0;
+	transform: scale(0.5);
+}
+
+#pause-toggle:checked~.circle-container .play-icon {
+	opacity: 1;
+	transform: scale(1);
+}
+
+/* Carousel Dots */
+.carousel-dots {
+	position: absolute;
+	bottom: 20px;
+	left: 0;
+	right: 0;
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	z-index: 10;
+}
+
+.carousel-dots input[type="radio"] {
+	display: none;
+}
+
+.carousel-dots label {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.5);
+	cursor: pointer;
+	transition: all 0.3s ease;
+	position: relative;
+}
+
+.carousel-dots label:hover {
+	background: rgba(255, 255, 255, 0.8);
+	transform: scale(1.2);
+}
+
+.carousel-dots label::after {
+	content: '';
+	position: absolute;
+	top: -6px;
+	left: -6px;
+	right: -6px;
+	bottom: -6px;
+	border-radius: 50%;
+}
+
+/* Dot control animation */
+#dot1:checked~.slides {
+	animation: none;
+	transform: translateX(0);
+}
+
+#dot2:checked~.slides {
+	animation: none;
+	transform: translateX(calc(-282px * 1));
+}
+
+#dot3:checked~.slides {
+	animation: none;
+	transform: translateX(calc(-282px * 2));
+}
+
+#dot4:checked~.slides {
+	animation: none;
+	transform: translateX(calc(-282px * 3));
+}
+
+#dot5:checked~.slides {
+	animation: none;
+	transform: translateX(calc(-282px * 4));
+}
+
+#dot6:checked~.slides {
+	animation: none;
+	transform: translateX(calc(-282px * 5));
+}
+
+/* Animation for sliding */
+@keyframes slide {
+	0% {
+		transform: translateX(0);
+	}
+
+	100% {
+		transform: translateX(calc(-282px * 6));
+	}
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	.carousel {
+		padding: 40px 0;
+	}
+
+	.slides {
+		width: calc(100% + 200px);
+		margin-left: -100px;
+	}
+
+	.slide {
+		width: 220px;
+		margin: 0 6px;
+	}
+
+	.slide img {
+		height: 250px;
+	}
+
+	@keyframes slide {
+		0% {
+			transform: translateX(0);
+		}
+
+		100% {
+			transform: translateX(calc(-226px * 6));
+		}
+	}
+
+	#dot2:checked~.slides {
+		transform: translateX(calc(-226px * 1));
+	}
+
+	#dot3:checked~.slides {
+		transform: translateX(calc(-226px * 2));
+	}
+
+	#dot4:checked~.slides {
+		transform: translateX(calc(-226px * 3));
+	}
+
+	#dot5:checked~.slides {
+		transform: translateX(calc(-226px * 4));
+	}
+
+	#dot6:checked~.slides {
+		transform: translateX(calc(-226px * 5));
+	}
+}
+
+/* Container fluid */
+.container-fluid {
+	width: 100%;
+	padding-right: 15px;
+	padding-left: 15px;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
